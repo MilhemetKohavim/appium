@@ -49,7 +49,7 @@
     "chai": "5.1.1",
     "chai-as-promised": "8.0.0",
     "get-port": "5.1.1",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "sinon": "18.0.0",
     "source-map-support": "0.5.21",
     "stoppable": "1.1.0",
