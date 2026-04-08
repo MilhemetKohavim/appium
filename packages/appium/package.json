@@ -81,7 +81,7 @@
     "bluebird": "3.7.2",
     "cross-env": "7.0.3",
     "lilconfig": "3.1.2",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "lru-cache": "10.4.3",
     "ora": "5.4.1",
     "package-changed": "3.0.0",
