@@ -42,7 +42,7 @@
     "bluebird": "3.7.2",
     "lodash": "4.17.21",
     "source-map-support": "0.5.21",
-    "vm2": "3.9.19",
+    "vm2": "3.11.3",
     "webdriverio": "8.40.3"
   },
   "peerDependencies": {
